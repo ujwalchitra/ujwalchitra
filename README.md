@@ -7,6 +7,7 @@ Building intelligent applications, solving real-world problems, and always learn
 </p>
 
 ---
+##
 <table>
 <tr>
 <td width="80%" valign="top">
@@ -35,8 +36,10 @@ Coffee         ████████░░ 80%
 Sleep          ██░░░░░░░░ 20%
 ```
 </td>
+</tr>
+</table>
 
-
+---
 
 
 ## 🚀 Tech Stack
