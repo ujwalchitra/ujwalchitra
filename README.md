@@ -7,6 +7,37 @@ Building intelligent applications, solving real-world problems, and always learn
 </p>
 
 ---
+<table>
+<tr>
+<td width="80%" valign="top">
+
+### 🧑‍💻 About Me
+
+* 💻 Software Developer passionate about building impactful applications.
+* 🤖 Exploring Artificial Intelligence and Machine Learning.
+* 🧩 Love solving challenging problems with efficient solutions.
+* 🌐 Interested in scalable systems, cloud technologies, and modern development.
+* 🚀 Always learning, experimenting, and building something new.
+* ☕ Powered by curiosity, creativity, and lots of coffee.
+
+</td>
+
+<td width="35%" valign="top">
+
+### ⚡ Developer Status
+
+```text
+System Status
+────────────────────────────
+Curiosity      ██████████ 100%
+Motivation     █████████░ 90%
+Coffee         ████████░░ 80%
+Sleep          ██░░░░░░░░ 20%
+```
+</td>
+
+
+
 
 ## 🚀 Tech Stack
 
@@ -20,28 +51,6 @@ Building intelligent applications, solving real-world problems, and always learn
 
 
 ---
-
-## 💡 Interests
-
-* 🚀 Full-Stack Development
-* 🤖 Artificial Intelligence
-* 📊 Machine Learning
-* 💻 Competitive Programming
-* 🌍 Open Source
-* ☁️ Cloud Computing
-
----
-### ⚡ Developer Status
-
-```text
-System Status
-────────────────────────────
-Curiosity      ██████████ 100%
-Motivation     █████████░ 90%
-Coffee         ████████░░ 80%
-Sleep          ██░░░░░░░░ 20%
-```
-
 
 ## 📄 Resume
 
